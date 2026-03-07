@@ -4,7 +4,7 @@ const baseURL = import.meta.env.VITE_BASE_URL || "https://route-posts.routemisr.
 
 export async function getAllUsers(token) {
   try {
-    const res = await axios.get(`${baseURL}/users/suggestions?limit=6`, {
+    const res = await axios.get(`${baseURL}/users/suggestions?limit=10`, {
       headers: { Authorization: `Bearer ${token}` },
     });
     return res.data;

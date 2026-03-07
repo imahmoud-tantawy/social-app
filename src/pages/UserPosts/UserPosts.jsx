@@ -53,12 +53,11 @@ export default function UserPosts() {
       if (data.message === 'success') {
         // Update global user state
         setUser(data.user);
-        // Clear preview since the global state photo URL will now be valid
         setPreview(null);
       }
     } catch (error) {
       console.error('Error in photo upload handler:', error);
-      setPreview(null); // Revert preview on error
+      setPreview(null);
     }
   }
 

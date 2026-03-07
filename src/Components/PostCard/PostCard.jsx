@@ -82,12 +82,9 @@ export default function PostCard({ post, token, user, refreshFeed, id }) {
 
     setIsAddingComment(true);
     try {
-      // استدعاء الـ API لإضافة كومنت جديد
       const response = await createComment(post._id, newComment, token);
-      // هنا createComment لازم يرجع object فيه message و comment الجديد
       if (response.data.message === "success") {
         setNewComment("");
-        // تحديث قائمة الكومنتات
         const updatedComments = await getAllComments(post._id);
         setComments(updatedComments.data.comments || []);
         toast.success("Comment added!");

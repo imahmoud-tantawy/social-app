@@ -12,7 +12,6 @@ export default function NewsFeed() {
   const [posts, setPosts] = useState([]);
   const [loading, setLoading] = useState(true);
 
-  // Create Post State
   const [newPostBody, setNewPostBody] = useState('');
   const [selectedImage, setSelectedImage] = useState(null);
   const [isPosting, setIsPosting] = useState(false);
@@ -20,7 +19,6 @@ export default function NewsFeed() {
   const fetchPosts = async () => {
     if (!token) return;
     try {
-      // Using the followed posts feed as it's more relevant for a "news feed"
       const { data } = await axios.get('https://route-posts.routemisr.com/posts/feed?limit=20&only=following', {
         headers: { authorization: `Bearer ${token}` }
       });
@@ -51,7 +49,7 @@ export default function NewsFeed() {
         toast.success('Post created successfully!');
         setNewPostBody('');
         setSelectedImage(null);
-        fetchPosts(); // Refresh feed
+        fetchPosts(); 
       }
     } catch (error) {
       console.error('Error creating post:', error);

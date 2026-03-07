@@ -34,7 +34,7 @@ export default function Notifications() {
                                     <button className="px-5 py-1.5 rounded-full text-sm font-bold bg-[#1877f2] text-white shadow-sm transition-all hover:bg-blue-600">
                                         All
                                     </button>
-                                    <button className="px-5 py-1.5 rounded-full text-sm font-bold bg-[#f0f2f5] text-[#050505] hover:bg-gray-200 transition-all font-semibold">
+                                    <button className="px-5 py-1.5 rounded-full text-sm font-bold bg-[#f0f2f5] text-[#050505] hover:bg-gray-200 transition-all">
                                         Unread
                                     </button>
                                 </div>

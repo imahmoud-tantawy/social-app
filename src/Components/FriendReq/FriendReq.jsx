@@ -16,10 +16,10 @@ export default function FriendReq() {
     try {
       setLoading(true);
       const { data } = await axios.get(
-        "https://route-posts.routemisr.com/users/suggestions?limit=50",
+        "https://route-posts.routemisr.com/users/suggestions?limit=10",
         { headers: { Authorization: `Bearer ${token}` } }
       );
-      console.log("Fetched suggestions:", data); // 🔹 لوج
+      console.log("Fetched suggestions:", data);
       if (data.message === "success") setUsers(data.data.suggestions || []);
     } catch (err) {
       console.error("Error fetching users:", err);
