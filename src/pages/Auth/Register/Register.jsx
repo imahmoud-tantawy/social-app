@@ -49,7 +49,7 @@ export default function Register() {
       let response = await regisretUser(data);
       console.log(response, "login response");
       //save to local storage
-      localStorage.setItem("userToken", response.data.token)
+      localStorage.setItem("userToken", response.data.data.token)
       console.log(response.data.data.token);
 
       //save inside Authcontext
